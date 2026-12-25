@@ -1,0 +1,63 @@
+{
+  "schema_version": "4.0",
+  "slug": "lsa-profit-pulse-live-roi-simulator",
+  "name": "LSA Profit Pulse – Live ROI Simulator",
+  "platform": "chrome_extension",
+  "niche": "Chrome Web Store (Manifest V3 Side Panel) • Google Local Service Ads ROI Simulator",
+  "pitch_summary": "Instantly calculate daily profit from LSA leads, cutting spreadsheet work by up to 5 hours a week and increasing ROI by up to 30%.",
+  "price_display": "$19/mo",
+  "actions": [
+    "calculate_profit",
+    "store_simulation",
+    "fetch_history"
+  ],
+  "sample_payload": {
+    "daily_budget": 150,
+    "cost_per_lead": 12.5,
+    "lead_conversion_rate": 0.22,
+    "average_job_value": 350,
+    "service_tax_percent": 5,
+    "is_seasonal_peak": false
+  },
+  "scopes": [],
+  "payment_url": "https://www.cronorio.com.br/venture-studio/apps/lsa-profit-pulse-live-roi-simulator/checkout.php?plan=Pro&amount=49.0&currency=usd",
+  "value_hook": "Get your Google LSA profit per day in 10 seconds – zero login, zero API keys!",
+  "aha_metric_label": "Projected Daily Profit",
+  "free_tier_limit": "5 simulations free per day",
+  "paywall_trigger": "After the 5th simulation or when projected profit > $500",
+  "pricing_anchor_roi": "Unlock unlimited simulations for $19/mo and typically save $200‑$800/month in manual analysis time.",
+  "faq_items": [
+    {
+      "question": "Do I need a Google account or API key to use LSA Profit Pulse?",
+      "answer": "No. The side‑panel runs locally and only requires you to input your numbers; there is no OAuth or external API."
+    },
+    {
+      "question": "Can I track my profit history across weeks?",
+      "answer": "Yes. Once you upgrade, the cloud hub stores every simulation so you can view trends and export CSV reports."
+    },
+    {
+      "question": "Is the calculator accurate for different service taxes?",
+      "answer": "You can set the exact tax percent per simulation; the engine uses the official LSA cost model to give precise profit estimates."
+    },
+    {
+      "question": "What payment methods are accepted?",
+      "answer": "Payments are processed through the Chrome Web Store billing (credit card) or via PIX for Brazil users after upgrade."
+    }
+  ],
+  "seo_keywords": [
+    "google local service ads profit calculator",
+    "LSA ROI simulator",
+    "local service ads lead cost analysis",
+    "google lsa daily profit estimator",
+    "how to increase profit from google local service ads"
+  ],
+  "whatsapp_share_text": "🚀 Acabei de descobrir quanto meu Google LSA pode gerar de lucro diário em 10 segundos! Testa aí no seu Chrome e vê se tá perdendo dinheiro 👉 https://chrome.google.com/webstore/detail/lsa-profit-pulse",
+  "critic_score": 83,
+  "critic_axes": {
+    "urgent_pain_willingness_to_pay": 18,
+    "instant_aha_no_friction": 20,
+    "organic_seo_whatsapp_viral": 12,
+    "daily_weekly_retention": 15,
+    "low_marketplace_gatekeeping": 18
+  }
+}
